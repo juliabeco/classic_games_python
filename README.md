@@ -38,7 +38,7 @@ classic-games/
 ├── main.py               # Main script to run all games from terminal 
 ├── data/
 │ ├── easy_questions_options.json
-│ ├──hard_questions_answers.json
+│ ├── hard_questions_answers.json
 │ └── words_hangman.txt
 ├── games/
 │ ├── __init__.py
@@ -51,7 +51,7 @@ classic-games/
 ├── image-1.png
 ├── image-2.png
 ├── ...
-└── image-6.png
+└── image-13.png
 ```
 
 ## Technologies Used
@@ -86,55 +86,55 @@ ASCII Art Generator:
 
 ### Welcome message and game options when running the program
 
-![alt text](resources/image-1.png)
+![alt text](resources/image-1.PNG)
 
 ### Selecting a game with interactive design
 
-![alt text](resources/image-13.png)
+![alt text](resources/image-13.PNG)
 
 ### Rock, Paper, Scissors – instructions message
 
-![alt text](resources/image-2.png)
+![alt text](resources/image-2.PNG)
 
 ### Rock, Paper, Scissors – example outputs
 
-![alt text](resources/image-3.png)
+![alt text](resources/image-3.PNG)
 
 ### Quiz Game – instructions message
 
-![alt text](resources/image-4.png)
+![alt text](resources/image-4.PNG)
 
 ### Quiz Game – Easy mode example
 
-![alt text](resources/image-5.png)
+![alt text](resources/image-5.PNG)
 
 ### Quiz Game – Hard mode example
 
-![alt text](resources/image-11.png)
+![alt text](resources/image-11.PNG)
 
 ### Quiz Game – example output in Easy mode
 
-![alt text](resources/image-6.png)
+![alt text](resources/image-6.PNG)
 
 ### Quiz Game – example message when winning
 
-![alt text](resources/image-7.png)
+![alt text](resources/image-7.PNG)
 
 ### Hangman – instructions message
 
-![alt text](resources/image-8.png)
+![alt text](resources/image-8.PNG)
 
 ### Hangman – example outputs
 
-![alt text](resources/image-9.png)
+![alt text](resources/image-9.PNG)
 
 ### Hangman – output when losing
 
-![alt text](resources/image-10.png)
+![alt text](resources/image-10.PNG)
 
 ### Message when the game ends, asking to play another game or end the session
 
-![alt text](resources/image-12.png)
+![alt text](resources/image-12.PNG)
 ---
 
 ###  ⭐ Adding New Topics and Questions ⭐
@@ -150,7 +150,7 @@ You can extend the quiz game with new questions or entire topics in two ways:
 
 This flexible structure allows you to customize and expand the quiz game according to your interests.
 
-## 💬 Notes❕ 
+## 💬 Notes ❕ 
 
 This project was originally developed as a group assignment during a bootcamp.  
 This version has been modified and improved individually for learning purposes and portfolio demonstration.
